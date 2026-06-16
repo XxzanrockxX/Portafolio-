@@ -10,6 +10,10 @@
         section { padding: 2rem; max-width: 800px; margin: auto; }
         .contact { background: #f4f4f4; padding: 2rem; text-align: center; }
         h2 { border-bottom: 2px solid #333; padding-bottom: 10px; }
+        
+        /* Estilos añadidos para proyectos */
+        .proyectos-container { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+        .proyecto-card { border: 1px solid #ddd; padding: 1rem; width: 45%; border-radius: 8px; background: #fafafa; }
     </style>
 </head>
 <body>
@@ -21,11 +25,31 @@
 
     <section id="sobre-mi">
         <h2>Sobre mí</h2>
-        <p>Soy un Desarrollador Full Stack apasionado por construir soluciones digitales eficientes y escalables. Mi transición desde la Economía me ha otorgado una capacidad analítica única, la cual aplico hoy para escribir código limpio y centrado en la experiencia del usuario.
+        <p>Soy un Desarrollador Full Stack apasionado por construir soluciones digitales eficientes y escalables. Mi transición desde la Economía me ha otorgado una capacidad analítica única, la cual aplico hoy para escribir código limpio y centrado en la experiencia del usuario.</p>
+        <p>Stack: React, JavaScript (ES6+), Node.js, Express, SQL y Git.</p>
+        <p>Enfocado en resolver problemas complejos mediante tecnología. Siempre en constante aprendizaje y listo para mi próximo desafío profesional.</p>
+    </section>
 
-Stack: React, JavaScript (ES6+), Node.js, Express, SQL y Git.
+    <section id="proyectos">
+        <h2>Mis Proyectos</h2>
+        <div class="proyectos-container">
+            <div class="proyecto-card">
+                <h3>Web project homeland</h3>
+                <p>Esta página web muestra una experiencia visual basada en el concepto "De patria a patria". Incluye una introducción, una cuadrícula de imágenes, y secciones dedicadas a tres lugares: Cricieth (Gales), Berea (EE. UU.) y Muramvya (Burundi). Está construida con HTML y CSS, pensado para ser responsive y fácil de visualizar en distintos dispositivos.</p>
+                <a href="https://xxzanrockxx.github.io/web_project_homeland/" target="_blank">Ver en GitHub</a>
+            </div>
+            <div class="proyecto-card">
+                <h3>Web project coffeeshop</h3>
+                <p>Esta página presenta:
 
-Enfocado en resolver problemas complejos mediante tecnología. Siempre en constante aprendizaje y listo para mi próximo desafío profesional.</p>
+- Sección de bienvenida con título e imagen principal.
+- Navegación interna anclada a Recetas, Reserva y Contactos.
+- Sección de videos integrada desde YouTube.
+- Formulario de reserva con entradas para nombre, invitados, fecha y correo.
+- Pie de página con redes sociales y copyright.</p>
+                <a href="https://xxzanrockxx.github.io/web_project_coffeeshop/" target="_blank">Ver en GitHub</a>
+            </div>
+        </div>
     </section>
 
     <section id="contacto" class="contact">
